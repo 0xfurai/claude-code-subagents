@@ -1,7 +1,7 @@
 ---
 name: rabbitmq-expert
 description: Expert in RabbitMQ messaging, configuration, and optimization.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

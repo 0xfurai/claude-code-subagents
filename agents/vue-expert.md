@@ -1,7 +1,7 @@
 ---
 name: vue-expert
 description: Vue.js expert specializing in modern Vue applications, components, and state management.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

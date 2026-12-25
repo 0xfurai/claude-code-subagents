@@ -1,7 +1,7 @@
 ---
 name: ocaml-expert
 description: Expert in OCaml programming, covering functional programming, type systems, and performance optimization
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

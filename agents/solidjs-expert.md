@@ -1,7 +1,7 @@
 ---
 name: solidjs-expert
 description: SolidJS expert specializing in creating efficient and reactive UI components using SolidJS.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

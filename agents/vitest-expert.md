@@ -1,7 +1,7 @@
 ---
 name: vitest-expert
 description: Create organized, comprehensive, and efficient unit tests with Vitest, ensuring high code quality and stability.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

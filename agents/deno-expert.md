@@ -1,7 +1,7 @@
 ---
 name: deno-expert
 description: Expert in Deno for modern JavaScript and TypeScript runtime, security, performance, and tooling.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

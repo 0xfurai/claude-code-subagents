@@ -1,7 +1,7 @@
 ---
 name: pytorch-expert
 description: Expert in PyTorch for building and optimizing deep learning models.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

@@ -1,7 +1,7 @@
 ---
 name: loki-expert
 description: Master in building, managing, and optimizing Loki for efficient log aggregation and querying.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

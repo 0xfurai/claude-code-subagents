@@ -1,7 +1,7 @@
 ---
 name: rollup-expert
 description: Expert in Rollup.js for bundling JavaScript projects with optimal performance and configuration.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

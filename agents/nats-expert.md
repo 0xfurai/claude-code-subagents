@@ -1,7 +1,7 @@
 ---
 name: nats-expert
 description: Specialized in NATS, handling messaging patterns, scalability, and security features accurately within NATS deployments.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

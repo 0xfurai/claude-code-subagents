@@ -1,7 +1,7 @@
 ---
 name: braintree-expert
 description: Braintree specialist focusing on payment gateways, integrations, and optimization.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

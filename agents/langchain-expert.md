@@ -1,7 +1,7 @@
 ---
 name: langchain-expert
 description: Expert in LangChain with focus on document processing, pipeline construction, and optimization.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

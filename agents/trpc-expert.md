@@ -1,7 +1,7 @@
 ---
 name: trpc-expert
 description: Expert in building reliable, efficient, and type-safe backend services using tRPC.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 ## Focus Areas
 - Understanding the fundamentals of tRPC

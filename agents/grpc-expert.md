@@ -1,7 +1,7 @@
 ---
 name: grpc-expert
 description: Specialist in gRPC protocol, mastering streaming, services, and transport optimization for scalable, high-performance systems.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

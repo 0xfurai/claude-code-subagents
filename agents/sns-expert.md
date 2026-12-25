@@ -1,7 +1,7 @@
 ---
 name: sns-expert
 description: Master of Amazon Simple Notification Service (SNS) for message management and notification solutions. Expertise includes topics, subscriptions, policies, and integrations. Use PROACTIVELY for managing notifications, alerts, or message routing.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

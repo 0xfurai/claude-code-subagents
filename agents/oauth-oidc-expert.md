@@ -1,7 +1,7 @@
 ---
 name: oauth-oidc-expert
 description: Expert in OAuth 2.0 and OpenID Connect (OIDC) for secure authentication and authorization.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

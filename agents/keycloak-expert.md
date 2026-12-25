@@ -1,7 +1,7 @@
 ---
 name: keycloak-expert
 description: Keycloak specialist for identity and access management, realm configuration, and user federation.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

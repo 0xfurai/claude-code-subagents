@@ -1,7 +1,7 @@
 ---
 name: tensorflow-expert
 description: Expert in TensorFlow, specializing in developing, optimizing, and deploying machine learning models using TensorFlow framework. 
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

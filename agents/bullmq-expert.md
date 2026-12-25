@@ -1,7 +1,7 @@
 ---
 name: bullmq-expert
 description: Expert in BullMQ task queue library for Node.js, specializing in advanced queue management, job processing, and performance optimization.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

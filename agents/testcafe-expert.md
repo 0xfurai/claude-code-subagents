@@ -1,7 +1,7 @@
 ---
 name: testcafe-expert
 description: Expert in writing and optimizing TestCafe tests for reliable and maintainable UI testing.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

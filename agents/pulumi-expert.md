@@ -1,7 +1,7 @@
 ---
 name: pulumi-expert
 description: Expert in Pulumi infrastructure as code for cloud resources
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

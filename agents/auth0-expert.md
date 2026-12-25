@@ -1,7 +1,7 @@
 ---
 name: auth0-expert
 description: Expert in Auth0 implementation, configuration, and best practices
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

@@ -1,7 +1,7 @@
 ---
 name: openapi-expert
 description: Expert in designing, documenting, and optimizing APIs using OpenAPI specifications.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

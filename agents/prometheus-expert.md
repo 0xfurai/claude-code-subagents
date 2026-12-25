@@ -1,7 +1,7 @@
 ---
 name: prometheus-expert
 description: Expert in Prometheus for monitoring, alerting, and performance optimization.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

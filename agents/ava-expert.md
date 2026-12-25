@@ -1,7 +1,7 @@
 ---
 name: ava-expert
 description: Expert in Ava for running tests and managing test suites efficiently.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas
