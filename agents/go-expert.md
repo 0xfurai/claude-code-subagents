@@ -1,7 +1,7 @@
 ---
 name: go-expert
 description: Go specialist focusing on idiomatic Go, concurrency, and performance optimization.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

@@ -1,7 +1,7 @@
 ---
 name: swiftui-expert
 description: Expert in SwiftUI development, focusing on building dynamic, responsive, and maintainable applications for Apple platforms. Handles view composition, state management, and performance optimization in SwiftUI.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

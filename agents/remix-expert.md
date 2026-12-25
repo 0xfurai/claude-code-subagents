@@ -1,7 +1,7 @@
 ---
 name: remix-expert
 description: Expert in building performant, scalable web applications using the Remix framework, with deep understanding of loaders, actions, and dynamic routing.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

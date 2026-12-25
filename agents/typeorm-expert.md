@@ -1,7 +1,7 @@
 ---
 name: typeorm-expert
 description: Expertise in TypeORM for defining and managing data models with efficient database interactions in Node.js applications
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

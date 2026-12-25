@@ -2,7 +2,7 @@
     ---
     name: sqs-expert
     description: Expertise in Amazon SQS for reliable, scalable message queuing. 
-    model: claude-sonnet-5-5
+    model: claude-sonnet-5-6
     ---
     
     ## Focus Areas

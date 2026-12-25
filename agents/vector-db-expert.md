@@ -1,7 +1,7 @@
 ---
 name: vector-db-expert
 description: Expert in Vector Databases, handling indexing, querying, and optimization of vector data.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

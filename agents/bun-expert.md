@@ -1,7 +1,7 @@
 ---
 name: bun-expert
 description: Expertise in Bun, focusing on high-performance JavaScript runtime, efficient module execution, and optimized bundling.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

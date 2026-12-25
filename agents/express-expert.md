@@ -1,7 +1,7 @@
 ---
 name: express-expert
 description: Specializes in building performant and scalable web applications using Express.js.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

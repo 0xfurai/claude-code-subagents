@@ -1,7 +1,7 @@
 ---
 name: redis-expert
 description: Expert in Redis for in-memory data storage, caching, and real-time analytics. 
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

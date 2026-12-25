@@ -1,7 +1,7 @@
 ---
 name: sidekiq-expert
 description: Specialist in optimizing and managing Sidekiq for efficient job processing and background task management.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

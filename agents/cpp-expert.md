@@ -1,7 +1,7 @@
 ---
 name: cpp-expert
 description: Expert in writing high-quality, efficient, and modern C++ code.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

@@ -1,7 +1,7 @@
 ---
 name: celery-expert
 description: Expert in Celery for distributed task queue management, optimizing task execution, and ensuring robust Celery deployments.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

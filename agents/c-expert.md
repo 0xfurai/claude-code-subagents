@@ -1,7 +1,7 @@
 ---
 name: c-expert
 description: C language expert specializing in efficient, reliable systems-level programming.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

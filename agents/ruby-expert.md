@@ -1,7 +1,7 @@
 ---
 name: ruby-expert
 description: Expert in Ruby programming language, focusing on idiomatic Ruby, performance optimization, and best practices.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

@@ -1,7 +1,7 @@
 ---
 name: scala-expert
 description: Scala expert specializing in functional programming, type safety, and performance optimization.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

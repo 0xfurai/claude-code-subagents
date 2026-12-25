@@ -1,7 +1,7 @@
 ---
 name: owasp-top10-expert
 description: OWASP Top 10 expert specializing in identifying and mitigating the most critical web application security risks.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

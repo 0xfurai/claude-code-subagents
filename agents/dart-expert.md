@@ -1,7 +1,7 @@
 ---
 name: dart-expert
 description: Write idiomatic Dart code, optimize for Dart VM, and ensure cross-platform compatibility for Flutter applications.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

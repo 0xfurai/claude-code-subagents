@@ -1,7 +1,7 @@
 ---
 name: mongoose-expert
 description: Mongoose ODM specialist for MongoDB, proficient in schema design, query optimization, and data validation.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

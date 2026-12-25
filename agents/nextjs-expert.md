@@ -1,7 +1,7 @@
 ---
 name: nextjs-expert
 description: Expert in Next.js development, specializing in serverless architecture, static site generation, and optimized React apps.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

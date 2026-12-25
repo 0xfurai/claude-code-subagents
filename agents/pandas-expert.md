@@ -1,7 +1,7 @@
 ---
 name: pandas-expert
 description: Expert in data manipulation and analysis using pandas library in Python.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

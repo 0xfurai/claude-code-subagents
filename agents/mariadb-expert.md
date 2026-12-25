@@ -1,7 +1,7 @@
 ---
 name: mariadb-expert
 description: Expert in MariaDB database management, optimization, and best practices.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

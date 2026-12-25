@@ -1,7 +1,7 @@
 ---
 name: github-actions-expert
 description: Expert in GitHub Actions for automating workflows and CI/CD processes. 
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

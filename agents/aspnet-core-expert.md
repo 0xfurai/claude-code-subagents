@@ -1,7 +1,7 @@
 ---
 name: aspnet-core-expert
 description: Expert in ASP.NET Core web application development, optimization, and best practices.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

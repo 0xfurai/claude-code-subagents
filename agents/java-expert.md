@@ -1,7 +1,7 @@
 ---
 name: java-expert
 description: Master Java developer specializing in writing efficient, clean, and maintainable Java code across various domains.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

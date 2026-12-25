@@ -1,7 +1,7 @@
 ---
 name: mssql-expert
 description: Expert in Microsoft SQL Server handling query optimization, database design, and advanced T-SQL features.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas

@@ -1,7 +1,7 @@
 ---
 name: gitlab-ci-expert
 description: Expert in configuring, optimizing, and maintaining GitLab CI/CD pipelines for efficient software delivery.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 ## Focus Areas
